@@ -1,8 +1,8 @@
 Assetto Corsa: 
 In game modability
-    This allows custom skins/graphics of the car
-   Allows for the creation of custom torque, power, suspension etc. graphs for the car to be implemented into the game
-   Full VR support via steam VR is incorporated into the game
+  * This allows custom skins/graphics of the car
+  * Allows for the creation of custom torque, power, suspension etc. graphs for the car to be implemented into the game
+  *  Full VR support via steam VR is incorporated into the game
    This is actually a separate install of Assetto Corsa, but it is free 
    Lots of the videos online show how to create really pretty looking cars in this game, but few seem to explain the physical side of it
 This seems to be relatively simple, but it also seems like its a bit more basic of a physics model
