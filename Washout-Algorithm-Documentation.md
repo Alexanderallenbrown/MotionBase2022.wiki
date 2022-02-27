@@ -1,4 +1,4 @@
-# Washout Filter
+# Washout Algorithm 
 
 ## Theory
 This filter is comprised of two main parts. The first is a high pass filter, this is what controls the "scoot" that will be referred to throughout this page. The second filter is a low pass filter, and this is what controls the "tilt" of the platform. The combination of these two filters allows the driver to experience an immediate and continued acceleration, unlike what would be possible if only one of these filters was present. Below the two filters are described in greater detail, and diagrams and figures are presented at the bottom of the page to clarify the meaning of these filters. 
