@@ -1,5 +1,66 @@
 # The Mini Simulator
 
+## Construction of the Mini Sim
+
+### Component List
+* 1 Base Piece
+* 1 Servo Holder
+* 1 Top Platform
+* 1 IMU/Arduino Holder
+* 1 Aurdino Pro Micro
+* 1 Arduino Uno R3
+* 1 BNO055 IMU
+* 1 Battery Connection
+* 1 Mini Stewart Platform PCB Board
+* 6 DM996 Servos
+* 6 4 pronged 
+* 6 1.75 inch threaded M3 Rods
+* 12 M3 Mini Plastic Rod Ends (RC4WD)
+* 40 M3 Bolts and Nuts
+
+### Construction Steps
+1. Begin by Securing the Arduino Uno R3 to the Base Piece. In order to do this it may be required that you remove the PCB Board from the top. Then using the 4 mounting points on the board and the 4 bolt holes on the underside of the base, secure the Uno to the base piece. 
+
+![IMG_8797](https://user-images.githubusercontent.com/98836477/162629312-bbdb5525-e79a-4384-8193-f1f692a25af3.jpg)
+
+2. Place the PCB board onto the UNO, being careful as the pins of the PCB board can easily be bent or damaged.
+
+![IMG_8798](https://user-images.githubusercontent.com/98836477/162634101-d91963f3-adfa-4182-b6dd-fdd2b9fd991b.jpeg)
+
+3. Next is to secure the servos to the servo base. In order to do this begin by placing a servo into one of the slots and then secure them by placing a nut into the slot on the backside of the holder and then working the bolt through the hole. Do this for all 4 holes, on each of the 6 servos. 
+
+![ServoHoldingBase_stumpy with 1 Arduino](https://user-images.githubusercontent.com/98836477/162634412-067b13f2-918b-4b78-9411-0f2afd32223f.png)
+
+4. Once all of the servos are connected the next step is to create the arms that will hold the platform. This is done by taking 2 of the Mini Plastic Rod Ends and 1 of the threaded M3 rods and screwing one of the rod ends into each of the threaded rods. 
+
+![IMG_8808](https://user-images.githubusercontent.com/98836477/162635752-cefde4d7-4b5d-4507-a1cf-0f019e640ea6.jpeg)
+
+
+5. Next is to secure the horns to the servos. This is done by taking the 4 pronged horns and removing 3 of the prongs. Then secure the rod ends to the last hole on the servo horn. Finally, place the horn onto the servo and then secure it onto the servo with the provided screws. Do this with all of the servos until there is a rod on each of the servos.
+
+![IMG_8801](https://user-images.githubusercontent.com/98836477/162634862-80557879-e513-4e56-8f8c-67e88877f206.jpeg)
+![IMG_8803](https://user-images.githubusercontent.com/98836477/162634846-e5f2b926-3ff0-4d01-8c1d-0e5a8b95e834.jpeg)
+
+6. Next is to attach the rods to the platform. To do this place an M3 nut in the slots on top of the platform and then slide the M3 bolts into the rod ends and through the holes and into the nuts. Do this for all of the rods. 
+
+![IMG_8805](https://user-images.githubusercontent.com/98836477/162635068-8cc4fe88-19da-42fe-8e2f-03f34c8a3bc7.jpeg)
+
+7. Next is to assemble the IMU/Arduino Holder. The first step of this is to secure the IMU into its holder. Do this by sliding M3 nuts into the slots on the side and then placing the M3 nuts through the pre drilled holes on the BNO055. 
+
+![Screen Shot 2022-04-10 at 3 00 51 PM](https://user-images.githubusercontent.com/98836477/162635385-b04cfaca-10ea-4c57-9cb4-7317a58c91fc.png)
+
+8. The next step to secure the Arduino holder to the IMU holder is to place an M3 nut in the final hole on the IMU holder and then place an M3 bolt into the hole on the bottom of the Arduino holder and go down into the nut. Securing it firmly before placing the Pro Micro into its holder. 
+
+![ElectronicsHolder2 v16](https://user-images.githubusercontent.com/98836477/162635493-b651d64d-8ace-4269-9b52-59756df41648.png)
+
+9. The final step is simple. Slide the IMU/Arduino Holder onto the platform, and then take the servo holder and place it onto the base. Then using the holes in the base to guide the wires plug in the servos, and the construction of the mini simulator is complete!
+
+![IMG_8806](https://user-images.githubusercontent.com/98836477/162635642-8a90c8e3-e667-4e1f-8b10-3a64d090405a.jpeg)
+
+![IMG_8807](https://user-images.githubusercontent.com/98836477/162635676-8c99ed6a-88f0-41e4-885b-75c3d98f62c0.jpeg)
+
+
+
 ## Validation Efforts
 
 ### How was the validation done?
