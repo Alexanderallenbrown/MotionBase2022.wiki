@@ -1,3 +1,5 @@
+## Research
+
 Assetto Corsa: 
 In game modability
   * This allows custom skins/graphics of the car
@@ -33,3 +35,9 @@ Current
 * Decide between rFactor 2 and AC
    * I will download both of these games to my computer at home and see what is going on
    * From what i can see online and based on a couple of videos I have seen, the best option in terms of customizability is rFactor, but I      want to play with AC a little to see if i can go deeper on the physics customizing side
+
+
+## Decision
+* rFactor2 is the game that is going to be used. It was chosen for two main reasons, the first is that it is compatible for Linux. This was a mistaken afterthought, but this was not a given with all of the games discussed above. The integration of the game with the hardware should be relatively simple as both the wheel, pedals and VR headset all show compatibility with both the linux system and the game.
+* rFactor2 also give room for modability. This will have to be explored further once the game has been fully installed and running, but the hope is to work with the Formula Hybrid Senior Design team and 
+
