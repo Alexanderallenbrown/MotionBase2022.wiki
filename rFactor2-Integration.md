@@ -3,7 +3,7 @@ This game was chosen for 2 main reasons. The first is that the game has a plugin
 
 ## Memory Sharing Plugin
 
-In order to get the telemetry off of the car from rFactor2, it is important to first download a plugin called rf2SharedMemoryPlugin.plg . There are a few ways to get this plugin in the right place, however the easiest way that this project found to do this was by simply installing simhub and setting simhub up to work with rFactor2. This software is used by hobbists to create custom dashboards, and therefore uses the same plugin to receive data. Once simhub is installed and setup with rF2, the plugin should pop up when you start the game. So by opening the game and navagating to settings from the home screen, there is a plugin selection box in the bottom right, just ensure that the rF2MemoryShare plugin is both there and turned on.
+In order to get the telemetry off of the car from rFactor2, it is important to first download a plugin called rf2SharedMemoryPlugin.dll. There are a few ways to get this plugin in the right place, however the easiest way that this project found to do this was by simply installing simhub and setting simhub up to work with rFactor2. This software is used by hobbists to create custom dashboards, and therefore uses the same plugin to receive data. Once simhub is installed and setup with rF2, the plugin should pop up when you start the game. So by opening the game and navagating to settings from the home screen, there is a plugin selection box in the bottom right, just ensure that the rF2MemoryShare plugin is both there and turned on.
 
 ## Getting Data from Plugin
 
