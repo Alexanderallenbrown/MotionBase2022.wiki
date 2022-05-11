@@ -17,6 +17,7 @@
 * 6 1.75 inch threaded M3 Rods
 * 12 M3 Mini Plastic Rod Ends (RC4WD)
 * 40 M3 Bolts and Nuts
+* 1 Arduino Shield
 
 ### Construction Steps
 1. Begin by Securing the Arduino Uno R3 to the Base Piece. In order to do this it may be required that you remove the PCB Board from the top. Then using the 4 mounting points on the board and the 4 bolt holes on the underside of the base, secure the Uno to the base piece. 
