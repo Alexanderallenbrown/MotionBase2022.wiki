@@ -1,6 +1,12 @@
 
 ![TurningOnPlatform 3](https://user-images.githubusercontent.com/98836477/167982463-30d485dc-4087-435b-bf26-db59b0520e89.jpeg)
 
+### Panel 
+![IMG_9005](https://user-images.githubusercontent.com/98836477/167982636-c770fd54-d475-4df6-bc5b-6a4ee35837e5.jpeg)
+
+### Back Breaker Board
+![IMG_9006](https://user-images.githubusercontent.com/98836477/167982656-5c554046-73a4-41bc-a505-0efbdabd2cce.jpeg)
+
 
 
 ![TurningOnPlatform 2](https://user-images.githubusercontent.com/98836477/167981930-320b5108-7437-4b54-a979-4089ca09467d.jpeg)
