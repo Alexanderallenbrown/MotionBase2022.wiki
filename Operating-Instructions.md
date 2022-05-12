@@ -1,3 +1,16 @@
+
+![TurningOnPlatform 2](https://user-images.githubusercontent.com/98836477/167981930-320b5108-7437-4b54-a979-4089ca09467d.jpeg)
+
+![SafeOperation](https://user-images.githubusercontent.com/98836477/167981625-c456671d-3c9c-4272-a6ff-6e6504c07410.jpeg)
+
+
+![Connecting to Rfactor2](https://user-images.githubusercontent.com/98836477/167981543-386c89f7-8016-455f-ae56-75be2a57e5af.jpeg)
+
+
+
+![ShutdownProcedures](https://user-images.githubusercontent.com/98836477/167981605-8185aafd-a6e6-4c47-b38d-e7804301f6a0.jpeg)
+
+
 ## Turning On The Platform
 
 1. Ensure that on the panel all of the top switches are to the left (disabled) and that the computer is turned on and ready to use. 
